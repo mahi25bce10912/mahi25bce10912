@@ -1,16 +1,12 @@
-## Hi there 👋
+## Mahi Gupta 
 
-<!--
-**mahi25bce10912/mahi25bce10912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  About Me
+- Branch : B.Tech in computer science and engineering CSE(core).
+- Year: 2025-2029 
+- I am interested in learning new technologies.
+- I am working on improving my skills in programming and development.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Goals
+- Learn new technologies
+- Build useful projects
+- Grow as a developer
